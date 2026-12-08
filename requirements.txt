@@ -1,0 +1,2 @@
+together
+pydantic>=2
